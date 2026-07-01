@@ -1,0 +1,26 @@
+[
+  {
+    "question": "How do I sign up?",
+    "expected": "Go to app.example.com, click Sign Up, enter email and password, verify email",
+    "answer": "To sign up, follow these steps:\n\n1. Go to app.example.com\n2. Click \"Sign Up\"\n3. Enter email and password\n4. Verify your email\n5. You're ready to go!",
+    "pass": false
+  },
+  {
+    "question": "What's your return policy?",
+    "expected": "30 days",
+    "answer": "Unfortunately, I couldn't find any information about your return policy in the provided context. It seems like the information provided only discusses payment methods, plans, and billing, but there's no mention of a return policy.",
+    "pass": false
+  },
+  {
+    "question": "How do I fix API key issues?",
+    "expected": "Verify you copied the full key, check if expired, generate new key, use correct endpoint",
+    "answer": "To fix API key issues, follow these steps:\n\n1. Verify you copied the full key\n2. Check if key has expired\n3. Generate a new key in settings\n4. Ensure you're using the correct endpoint",
+    "pass": false
+  },
+  {
+    "question": "What API limits are on the Pro plan?",
+    "expected": "100,000 API calls per month",
+    "answer": "100,000 API calls/month.",
+    "pass": false
+  }
+]

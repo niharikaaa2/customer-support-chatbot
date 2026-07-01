@@ -1,0 +1,219 @@
+[
+  {
+    "config": {
+      "chunk_size": 300,
+      "overlap": 100,
+      "k": 3,
+      "prompt_style": "simple"
+    },
+    "accuracy": 0.8487397643496237,
+    "results": [
+      {
+        "question": "How do I sign up?",
+        "answer": "To sign up, follow these steps:\n\n1. Go to app.example.com.\n2. Click \"Sign Up.\"\n3. Enter your email and password.\n4. Verify your email.\n5. You're ready to go!\n\nAfter signing up, you can proceed with creating a new project, inviting team members, and configuring settings to start building on our platform.",
+        "similarity": 0.877732372734469
+      },
+      {
+        "question": "What's your return policy?",
+        "answer": "Our return policy is a 30-day money-back guarantee on all plans. If you're not satisfied within 30 days of purchase, you can contact us at support@example.com to initiate the refund process. We'll need your order number and the reason for the return, and we'll issue a full refund within 5-7 business days.",
+        "similarity": 0.8508746729993011
+      },
+      {
+        "question": "How do I fix API key issues?",
+        "answer": "To fix API key issues, follow these steps:\n\n1. **Verify you copied the full key**: Double-check that you have copied the entire API key, as it may not work if even a single character is missing.\n2. **Check if key has expired**: Ensure that your API key is valid and has not expired.\n3. **Generate a new key in settings**: If the key is expired or not working, try generating a new one from the settings section.\n4. **Ensure you're using the correct endpoint**: Verify that you are using the correct API endpoint to avoid any compatibility issues.\n\nIf none of these steps resolve the issue, you can also try checking your internet connection and ensuring that you have the necessary permissions to access the API.",
+        "similarity": 0.751845600723156
+      },
+      {
+        "question": "What API limits are on the Pro plan?",
+        "answer": "On the Pro plan, there are 100,000 API calls per month.",
+        "similarity": 0.9145064109415688
+      }
+    ]
+  },
+  {
+    "config": {
+      "chunk_size": 200,
+      "overlap": 50,
+      "k": 3,
+      "prompt_style": "simple"
+    },
+    "accuracy": 0.851663389711278,
+    "results": [
+      {
+        "question": "How do I sign up?",
+        "answer": "To sign up, follow these steps:\n\n1. Go to app.example.com.\n2. Click on the \"Sign Up\" button.\n3. Enter your email address and create a password.\n4. Verify your email by following the instructions sent to you.\n\nYou will then be ready to start using the platform.",
+        "similarity": 0.883999971749896
+      },
+      {
+        "question": "What's your return policy?",
+        "answer": "Our return policy is a 30-day money-back guarantee on all plans. If you're not satisfied, you can get a full refund within 30 days.",
+        "similarity": 0.8790628964570485
+      },
+      {
+        "question": "How do I fix API key issues?",
+        "answer": "To fix API key issues, follow these steps:\n\n1. Verify you copied the full key.\n2. Check if the key has expired and consider generating a new one in settings if necessary.\n3. Ensure you're using the correct endpoint.\n\nThese steps should help resolve any problems related to your API key.",
+        "similarity": 0.7533355173109839
+      },
+      {
+        "question": "What API limits are on the Pro plan?",
+        "answer": "The Pro plan has a limit of 100,000 API calls per month.",
+        "similarity": 0.8902551733271837
+      }
+    ]
+  },
+  {
+    "config": {
+      "chunk_size": 500,
+      "overlap": 150,
+      "k": 3,
+      "prompt_style": "simple"
+    },
+    "accuracy": 0.8871899874141518,
+    "results": [
+      {
+        "question": "How do I sign up?",
+        "answer": "To sign up, go to app.example.com, click \"Sign Up\", enter your email and password, and then verify your email. That's it. You're ready to go!",
+        "similarity": 0.929584164735067
+      },
+      {
+        "question": "What's your return policy?",
+        "answer": "We offer a 30-day money-back guarantee on all plans. If you're not satisfied, you can return within 30 days and get a full refund.",
+        "similarity": 0.8939197845552997
+      },
+      {
+        "question": "How do I fix API key issues?",
+        "answer": "To fix API key issues, follow these steps:\n\n1. Verify you copied the full key.\n2. Check if the key has expired.\n3. Generate a new key in settings.\n4. Ensure you're using the correct endpoint.\n\nIf the issue persists, you can also try contacting support for further assistance.",
+        "similarity": 0.7552185950157384
+      },
+      {
+        "question": "What API limits are on the Pro plan?",
+        "answer": "100,000 API calls/month.",
+        "similarity": 0.9700374053505023
+      }
+    ]
+  },
+  {
+    "config": {
+      "chunk_size": 300,
+      "overlap": 100,
+      "k": 5,
+      "prompt_style": "simple"
+    },
+    "accuracy": 0.8842734768097282,
+    "results": [
+      {
+        "question": "How do I sign up?",
+        "answer": "To sign up, follow these steps:\n\n1. Go to app.example.com\n2. Click \"Sign Up\"\n3. Enter your email and password\n4. Verify your email \n\nOnce you complete these steps, you're ready to get started with our platform.",
+        "similarity": 0.9115177956001845
+      },
+      {
+        "question": "What's your return policy?",
+        "answer": "We offer a 30-day money-back guarantee on all plans.",
+        "similarity": 0.8979058534680582
+      },
+      {
+        "question": "How do I fix API key issues?",
+        "answer": "To fix API key issues, follow these steps:\n\n1. Verify you copied the full key.\n2. Check if the key has expired.\n3. Generate a new key in settings.\n4. Ensure you're using the correct endpoint.\n\nIf the issue persists, review your steps and ensure everything is accurate before reaching out for further assistance.",
+        "similarity": 0.7576328528201678
+      },
+      {
+        "question": "What API limits are on the Pro plan?",
+        "answer": "100,000 API calls/month.",
+        "similarity": 0.9700374053505023
+      }
+    ]
+  },
+  {
+    "config": {
+      "chunk_size": 300,
+      "overlap": 100,
+      "k": 3,
+      "prompt_style": "detailed"
+    },
+    "accuracy": 0.7829959121958596,
+    "results": [
+      {
+        "question": "How do I sign up?",
+        "answer": "To sign up, follow these steps: \n\n1. Go to app.example.com\n2. Click \"Sign Up\"\n3. Enter email and password\n4. Verify your email",
+        "similarity": 0.9273562078505544
+      },
+      {
+        "question": "What's your return policy?",
+        "answer": "We offer a 30-day money-back guarantee on all plans.",
+        "similarity": 0.8979058534680582
+      },
+      {
+        "question": "How do I fix API key issues?",
+        "answer": "To fix API key issues, please try the following steps: \n\n1. Verify you copied the full key.\n2. Check if the key has expired.\n3. Generate a new key in settings.\n4. Ensure you're using the correct endpoint.\n\nIf you continue to experience issues, please refer to additional troubleshooting steps in our documentation.",
+        "similarity": 0.7426211048166734
+      },
+      {
+        "question": "What API limits are on the Pro plan?",
+        "answer": "I don't have that information.",
+        "similarity": 0.5641004826481522
+      }
+    ]
+  },
+  {
+    "config": {
+      "chunk_size": 300,
+      "overlap": 100,
+      "k": 3,
+      "prompt_style": "chain_of_thought"
+    },
+    "accuracy": 0.810302838342841,
+    "results": [
+      {
+        "question": "How do I sign up?",
+        "answer": "Let's break it down step by step:\n\n1. The question is asking about: Signing up for the platform.\n2. The relevant information is: The provided documentation on \"Getting Started with Our Platform\" under the \"Sign Up\" section.\n3. My answer is: To sign up, follow these steps: Go to app.example.com, click \"Sign Up\", enter your email and password, and then verify your email. After verifying your email, you're ready to go!",
+        "similarity": 0.8774712703679977
+      },
+      {
+        "question": "What's your return policy?",
+        "answer": "Step 1: The question is asking about: \n'What's your return policy?'\n\nStep 2: The relevant information is: \nThe documentation provided under the 'Returns and Refunds Policy' section, which explains the return window and the refund process.\n\nStep 3: My answer is: \nOur return policy offers a 30-day money-back guarantee on all plans. To initiate a return, please contact us at support@example.com within 30 days of purchase, provide your order number and reason, and we'll issue a full refund within 5-7 business days.",
+        "similarity": 0.8353017661715625
+      },
+      {
+        "question": "How do I fix API key issues?",
+        "answer": "Step 1: Read the question carefully\nThe question is asking about: \"How do I fix API key issues?\"\n\nStep 2: Find relevant information in the context\nThe relevant information is: The common issue and solution provided for \"API Key Not Working\", which includes:\n1. Verify you copied the full key\n2. Check if key has expired\n3. Generate a new key in settings\n4. Ensure you're using correct endpoint\n\nStep 3: Provide a clear, accurate answer\nMy answer is: To fix API key issues, you should follow these steps: \n1. Verify that you copied the full API key correctly.\n2. Check if the API key has expired. If so, you'll need to generate a new key in the settings.\n3. If the key is not expired, try generating a new key in the settings.\n4. Ensure that you're using the correct endpoint with your API key.\n\nPlease note that these steps are based on the provided common issues and solutions, and may need to be adjusted based on the actual issue you're experiencing.",
+        "similarity": 0.7681317083560415
+      },
+      {
+        "question": "What API limits are on the Pro plan?",
+        "answer": "Step 1: Read the question carefully\n1. The question is asking about: API limits on the Pro plan.\n\nStep 2: Find relevant information in the context\nThe relevant information is: Enterprise Plan (Custom) and Billing FAQs. However, there's no specific information about API limits in the provided context. The closest information is about the Enterprise Plan (Custom) which includes \"Unlimited API calls\". \n\nStep 3: Provide a clear, accurate answer\nSince the Enterprise Plan (Custom) includes \"Unlimited API calls\", I will answer based on this information. However, since the question specifically asks about the Pro plan and does not mention API limits in the provided information, my answer will be based on the assumption that the question is about the general information related to API limits.\n\nMy answer is: Unfortunately, there's no specific information about API limits on the Pro plan in the provided context.",
+        "similarity": 0.7603066084757619
+      }
+    ]
+  },
+  {
+    "config": {
+      "chunk_size": 200,
+      "overlap": 50,
+      "k": 5,
+      "prompt_style": "detailed"
+    },
+    "accuracy": 0.8789358198004878,
+    "results": [
+      {
+        "question": "How do I sign up?",
+        "answer": "To sign up, go to app.example.com, click \"Sign Up,\" and follow these steps:\n\n1. Enter your email and password.\n2. Verify your email.\n\nYou're ready to go after completing these steps.",
+        "similarity": 0.9421048475166067
+      },
+      {
+        "question": "What's your return policy?",
+        "answer": "Our return policy is a 30-day money-back guarantee on all plans.",
+        "similarity": 0.902996920912676
+      },
+      {
+        "question": "How do I fix API key issues?",
+        "answer": "To fix API key issues, please try the following steps: \n\n1. Verify you copied the full key\n2. Check if key has expired\n3. Generate a new key in settings\n4. Ensure you're using the correct endpoint",
+        "similarity": 0.7822342754735803
+      },
+      {
+        "question": "What API limits are on the Pro plan?",
+        "answer": "The Pro Plan has 100,000 API calls/month.",
+        "similarity": 0.8884072352990882
+      }
+    ]
+  }
+]

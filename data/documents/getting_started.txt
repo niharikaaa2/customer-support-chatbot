@@ -1,0 +1,24 @@
+Getting Started with Our Platform
+
+Welcome! Here's how to get started:
+
+1. Sign Up
+   - Go to app.example.com
+   - Click "Sign Up"
+   - Enter email and password
+   - Verify your email
+   - You're ready to go!
+
+2. First Steps
+   - Create a new project
+   - Invite team members
+   - Configure settings
+   - Start building
+
+3. Dashboard
+   - View your projects
+   - Check usage statistics
+   - Manage billing
+   - Access documentation
+
+For more help, visit our docs or contact support@example.com

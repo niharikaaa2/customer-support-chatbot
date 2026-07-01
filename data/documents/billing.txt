@@ -1,0 +1,33 @@
+Billing and Pricing
+
+Our Plans:
+
+Free Plan ($0/month)
+- Up to 1 project
+- 1000 API calls/month
+- Community support
+- Basic analytics
+
+Pro Plan ($29/month)
+- Unlimited projects
+- 100,000 API calls/month
+- Email support
+- Advanced analytics
+- Custom integrations
+
+Enterprise Plan (Custom)
+- Everything in Pro
+- Unlimited API calls
+- Priority support
+- Custom SLA
+- Dedicated account manager
+
+Billing FAQs:
+Q: Can I change my plan anytime?
+A: Yes, changes take effect immediately. If upgrading, you'll be charged prorated amount.
+
+Q: Do you offer annual discounts?
+A: Yes, 20% off when you pay annually.
+
+Q: What payment methods do you accept?
+A: Credit card, PayPal, and bank transfer for Enterprise.

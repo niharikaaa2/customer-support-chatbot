@@ -1,0 +1,30 @@
+[
+  {
+    "question": "How do I sign up?",
+    "expected": "Go to app.example.com and click Sign Up",
+    "answer": "Go to app.example.com, click \"Sign Up\", enter email and password, and then verify your email.",
+    "similarity": 0.9186067677781314,
+    "pass": true
+  },
+  {
+    "question": "What's your return policy?",
+    "expected": "30 day money-back guarantee",
+    "answer": "We offer a 30-day money-back guarantee on all plans.",
+    "similarity": 0.8979058534680582,
+    "pass": true
+  },
+  {
+    "question": "How do I fix API key issues?",
+    "expected": "Verify you copied the key and check if it has expired",
+    "answer": "To fix API key issues, try the following steps:\n\n1. Verify you copied the full key\n2. Check if key has expired\n3. Generate a new key in settings\n4. Ensure you're using correct endpoint",
+    "similarity": 0.7869232557386603,
+    "pass": true
+  },
+  {
+    "question": "What API limits are on the Pro plan?",
+    "expected": "100,000 API calls per month",
+    "answer": "100,000 API calls/month.",
+    "similarity": 0.9700374053505023,
+    "pass": true
+  }
+]

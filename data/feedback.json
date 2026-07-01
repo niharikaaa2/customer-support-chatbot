@@ -1,0 +1,21 @@
+{
+  "helpful": 2,
+  "not_helpful": 1,
+  "queries": [
+    {
+      "id": 0,
+      "helpful": true,
+      "timestamp": "2026-06-30T15:54:26.531375"
+    },
+    {
+      "id": 1,
+      "helpful": true,
+      "timestamp": "2026-06-30T15:54:34.303966"
+    },
+    {
+      "id": 2,
+      "helpful": false,
+      "timestamp": "2026-06-30T15:55:03.227478"
+    }
+  ]
+}
